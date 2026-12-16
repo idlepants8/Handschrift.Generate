@@ -8,6 +8,7 @@ button{font:600 16px system-ui;padding:10px 18px;margin:14px 8px 8px 0;cursor:po
 <p>Schreibt deinen Text mit <b>deiner eigenen Handschrift</b> (je Zeichen 3 Variationen) auf <b>liniertes A4</b> und speichert <code>.goodnotes</code>-Dateien mit radierbaren Strichen. Bei langem Text entsteht je Seite eine Datei.</p>
 <label>Schrift</label><div id="fa">Aktiv: Standard-Schrift</div><input type="file" id="gf" accept=".json,application/json"> <button id="gd">Standard-Schrift</button>
 <label>Text</label><textarea id="tx">Die tollen Hausaufgaben werden selbstverständlich selber gelöst!</textarea>
+<label><input type="checkbox" id="ch"> Chemie-Formeln automatisch tiefstellen (H2O → H₂O)</label>
 <div class="r"><div><label>Schriftgröße</label><input type="number" id="sz" value="44"></div><div><label>Zeilen je Textzeile</label><input type="number" id="lh" value="1" min="1"></div><div><label>Startzeile</label><input type="number" id="fl" value="1" min="1"></div>
 <div><label>Zittern</label><input type="number" id="jt" value="0.6" step="0.2"></div><div><label>Strichdicke</label><input type="number" id="kk" value="1" step="0.1"></div></div>
 <button id="go">Erzeugen</button><button id="sh" disabled>In Goodnotes öffnen / teilen</button><div id="st"></div><div id="out"></div><div id="pv"></div></section>
